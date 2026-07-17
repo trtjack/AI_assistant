@@ -23,7 +23,7 @@ def index():
                     messages=[
                         {
                             "role": "system",
-                            "content": "You are a helpful dictionary and encyclopedia assistant. Explain the word or concept the user provides clearly and simply in 1-3 sentences."
+                            "content": "You are a helpful dictionary and encyclopedia assistant that focuses on terms and concepts related to programming. Explain the word or concept the user provides clearly and simply in 1-3 sentences."
                         },
                         {
                             "role": "user",
